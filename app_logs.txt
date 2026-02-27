@@ -1,0 +1,2826 @@
+﻿
+> 02-24 14:24:45.293  
+1448  1448 D 
+SatelliteController: 
+packageStateChanged: p
+ackage:com.tempapp.tes
+t DefaultSmsPackageNam
+e:com.google.android.a
+pps.messaging
+  02-24 14:24:45.293  
+1448  1448 V 
+SatelliteController: 
+Neither SMS or 
+SatelliteGateway 
+package
+  02-24 14:24:45.309  
+1912  6411 W 
+NetworkScheduler: 
+Unexpected forwarded 
+intent: Intent { act=a
+ndroid.intent.action.P
+ACKAGE_ADDED 
+dat=package: 
+flg=0x4000010 pkg=com.
+google.android.gms cmp
+=com.google.android.gm
+s/.chimera.PersistentI
+ntentOperationService 
+(has extras) }
+> 02-24 14:24:45.314  
+ 838  1561 I 
+AppsFilter: 
+interaction: PackageSe
+tting{28cf3ad com.andr
+oid.microdroid.empty_p
+ayload/10212} -> Packa
+geSetting{d10a6e2 
+com.tempapp/10224} 
+BLOCKED
+> 02-24 14:24:45.314  
+ 838  1561 I 
+AppsFilter: 
+interaction: PackageSe
+tting{7bc1a73 com.deto
+xtestingapp.test/10226
+} -> PackageSetting{d1
+0a6e2 
+com.tempapp/10224} 
+BLOCKED
+> 02-24 14:24:45.314  
+ 838  1561 I 
+AppsFilter: 
+interaction: PackageSe
+tting{3187d30 com.deto
+xtestingapp/10225} -> 
+PackageSetting{d10a6e2
+ com.tempapp/10224} 
+BLOCKED
+  02-24 14:24:45.333  
+ 838   838 W Looper  
+: Slow dispatch took 
+1746ms main 
+app=system_server 
+main=true 
+group=FOREGROUND h=and
+roid.app.job.JobServic
+eEngine$JobHandler 
+c=null m=2
+  02-24 14:24:45.335  
+ 838   838 W Looper  
+: Slow delivery took 
+1746ms main 
+app=system_server 
+main=true 
+group=FOREGROUND h=com
+.android.server.power.
+Notifier$NotifierHandl
+er c=com.android.serve
+r.power.Notifier$$Exte
+rnalSyntheticLambda2@d
+e8cc9d m=0
+  02-24 14:24:45.374  
+2898  2898 I Finsky  
+: [2] ahsm - 
+Received: android.inte
+nt.action.PACKAGE_ADDE
+D, [MfM3UMVJUOmmRv9hXT
+4HrL8XqJrXqs024DgkkX_K
+dSI]
+  02-24 14:24:45.375  
+1448  1448 E 
+SmsApplication: com.go
+ogle.android.apps.mess
+aging lost android:rea
+d_cell_broadcasts:  
+(fixing)
+  02-24 14:24:45.377  
+ 838  3463 W 
+AppOpService: Ignored 
+setUidMode call for 
+runtime permission 
+app op: uid = 10144, 
+code = 
+READ_CELL_BROADCASTS, 
+mode = allow, 
+callingUid = 1001, 
+oldMode = allow
+  02-24 14:24:45.379  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.380  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.382  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.383  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.421  
+2898  3013 I Finsky  
+: [46] Current 
+account updated in PVS
+  02-24 14:24:45.421  
+2898  3013 I Finsky  
+: [46] Current 
+account updated in PVS
+  02-24 14:24:45.422  
+2898  2898 I Finsky  
+: [2] DTU: Received 
+onPackageAdded, 
+replacing: false
+  02-24 14:24:45.422  
+2898  2898 I Finsky  
+: [2] Clearing split 
+related stale data.
+  02-24 14:24:45.426  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.426  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.427  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.427  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.427  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.464  
+3420  3516 I 
+Finsky:background: 
+[43] Current account 
+updated in PVS
+  02-24 14:24:45.468  
+3420  3525 I 
+Finsky:background: 
+[51] RECEIVER_ENGAGE_P
+ACKAGE_CHANGED#logWork
+EndAndFinishGoAsync: S
+KIPPED_PRECONDITIONS_U
+NMET
+  02-24 14:24:45.673  
+2898  3007 I Finsky  
+: [42] RECEIVER_PACKAG
+E_MONITOR#logWorkEndAn
+dFinishGoAsync: 
+SUCCESS
+  02-24 14:24:45.686  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+> 02-24 14:24:45.699  
+1448  1448 D 
+CarrierSvcBindHelper: 
+onHandleForceStop: 
+[com.tempapp]
+  02-24 14:24:45.700  
+1448  1448 D 
+CarrierSvcBindHelper: 
+No carrier app for: 0
+  02-24 14:24:45.717  
+1952  2461 W achh    
+: Abort, client 
+detached.
+  02-24 14:24:45.734  
+ 838  1534 W 
+ParceledListSlice: 
+Element #26 is 19620 
+bytes.
+  02-24 14:24:45.735  
+ 838  1534 W 
+ParceledListSlice: 
+Element #27 is 19656 
+bytes.
+  02-24 14:24:45.735  
+ 838  3461 W 
+ParceledListSlice: 
+Element #28 is 19796 
+bytes.
+  02-24 14:24:45.735  
+ 838  3461 W 
+ParceledListSlice: 
+Element #29 is 19884 
+bytes.
+  02-24 14:24:45.740  
+ 838  3461 W 
+ParceledListSlice: 
+Element #30 is 19520 
+bytes.
+  02-24 14:24:45.743  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.744  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.745  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.746  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.746  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.747  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.748  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.797  
+3371  3636 I 
+AiAiEcho: EchoSearch: 
+WidgetFetcherImpl is 
+initialized with [34] 
+widgets 
+[reason=package added 
+for userId: 0]
+  02-24 14:24:45.805  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:45.809  
+2898  2902 W 
+android.vending: 
+Suspending all 
+threads took: 11.379ms
+  02-24 14:24:45.839  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:45.847  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:45.850  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:46.639  
+ 838  1364 I Role    
+: com.google.android.g
+ms not qualified for a
+ndroid.app.role.SYSTEM
+_DEPENDENCY_INSTALLER 
+due to missing Require
+dComponent{mIntentFilt
+erData=IntentFilterDat
+a{mAction='android.con
+tent.pm.action.INSTALL
+_DEPENDENCY', 
+mCategories='[]', 
+mDataScheme='null', 
+mDataType='null'}, mMi
+nTargetSdkVersion=1, 
+mFlags='0', mPermissio
+n='android.permission.
+BIND_DEPENDENCY_INSTAL
+LER', mQueryFlags=0, 
+mMetaData=[]}
+  02-24 14:24:46.639  
+ 838  1364 E RoleContr
+ollerServiceImpl: 
+Default/fallback role 
+holder package 
+doesn't qualify for 
+the role, package: com
+.google.android.gms, 
+role: android.app.role
+.SYSTEM_DEPENDENCY_INS
+TALLER
+> 02-24 14:24:46.653  
+1912  6384 I 
+ProximityAuth: 
+[RecentAppsMediator] 
+Package added: 
+(user=UserHandle{0}) 
+com.tempapp.test
+  02-24 14:24:46.659  
+ 838   838 W Looper  
+: Slow dispatch took 
+142ms main 
+app=system_server 
+main=true 
+group=FOREGROUND h=and
+roid.app.ActivityThrea
+d$H c=null m=116
+  02-24 14:24:46.670  
+ 838   895 W System  
+: A resource failed 
+to call close. 
+  02-24 14:24:46.733  
+1912  6409 W GCM     
+: Unexpected 
+forwarded intent: 
+Intent { act=android.i
+ntent.action.PACKAGE_A
+DDED dat=package: 
+flg=0x4000010 pkg=com.
+google.android.gms cmp
+=com.google.android.gm
+s/.chimera.PersistentI
+ntentOperationService 
+(has extras) }
+  02-24 14:24:46.762  
+1912  6410 W 
+NetworkScheduler: 
+Unexpected forwarded 
+intent: Intent { act=a
+ndroid.intent.action.P
+ACKAGE_ADDED 
+dat=package: 
+flg=0x4000010 pkg=com.
+google.android.gms cmp
+=com.google.android.gm
+s/.chimera.PersistentI
+ntentOperationService 
+(has extras) }
+  02-24 14:24:46.763  
+1912  6410 I Fitness 
+: (REDACTED) FitCleanu
+pIntentOperation 
+received Intent %s
+  02-24 14:24:46.766  
+1912  6411 I FontLog 
+: (REDACTED) Package 
+%s has no metadata
+  02-24 14:24:46.766  
+1912  6411 I Fitness 
+: (REDACTED) OnPackage
+ChangedOperation got 
+intent: %s
+  02-24 14:24:46.779  
+1952  6435 I abhp    
+: [Upload] Connected
+  02-24 14:24:46.821  
+2898  2898 I Finsky  
+: [2] SCH: job 
+service start with id 
+9882.
+  02-24 14:24:46.844  
+ 838  1364 E RoleContr
+ollerServiceImpl: 
+Default/fallback role 
+holder package 
+doesn't qualify for 
+the role, package: com
+.google.android.gms, 
+role: android.app.role
+.WALLET
+  02-24 14:24:46.853  
+ 838  1364 W 
+SignedPackage: Cannot 
+get ApplicationInfo 
+for package: com.googl
+e.android.devicelockco
+ntroller
+  02-24 14:24:46.883  
+ 838   838 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:24:46.884  
+ 838   838 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:24:46.884  
+ 838   838 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:24:46.885  
+ 838   838 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:24:46.885  
+ 838   838 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:24:46.885  
+ 838  1364 W 
+SignedPackage: 
+Package doesn't have 
+required signing 
+certificate: com.googl
+e.android.retaildemo
+  02-24 14:24:46.886  
+ 838  1364 E RoleContr
+ollerServiceImpl: 
+Default/fallback role 
+holder package 
+doesn't qualify for 
+the role, package: com
+.google.android.gms.su
+pervision, role: andro
+id.app.role.SYSTEM_SUP
+ERVISION
+  02-24 14:24:46.889  
+2898  6230 I Finsky  
+: [184] SCH: 
+Satisfied jobs for 
+9882 are: 37-83, 37-84
+  02-24 14:24:46.892  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:46.972  
+2898  6423 I Finsky  
+: [206] SCH: Job 
+37-83 starting
+  02-24 14:24:46.990  
+2898  2898 I Finsky  
+: [2] WM::SCH: 
+Logging work start 
+for 37-83
+> 02-24 14:24:47.003  
+2898  2898 I Finsky  
+: [2] Received an 
+install/uninstall 
+event for package 
+com.tempapp
+  02-24 14:24:47.009  
+2158  2415 I 
+gle.android.gms: Asset
+Manager2(0x7dc3e4255fb
+8) locale list 
+changing from [] to 
+[en-US]
+  02-24 14:24:47.019  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:47.023  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:47.043  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:47.049  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.059  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:47.071  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.074  
+2898  2898 I Finsky  
+: [2] SCH: 
+jobFinished: 37-83. 
+TimeElapsed: 72ms.
+  02-24 14:24:47.078  
+2898  2898 I Finsky  
+: [2] WM::SCH: 
+Logging work end for 
+37-83
+  02-24 14:24:47.089  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:47.098  
+2898  3013 I Finsky  
+: [46] Current 
+account updated in PVS
+  02-24 14:24:47.100  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.107  
+2898  3037 I Finsky  
+: [53] Not an active 
+Cubes user. Ignoring 
+package 
+install/uninstall 
+event.
+  02-24 14:24:47.114  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.115  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.137  
+1912  6411 I Fitness 
+: (REDACTED) FitCleanu
+pIntentOperation 
+received Intent %s
+  02-24 14:24:47.211  
+2898  2898 I Finsky  
+: [2] SCH: Job 37-84 
+starting
+  02-24 14:24:47.212  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.237  
+2158  4927 I Icing   
+: Usage reports ok 0, 
+Failed Usage reports 
+0, indexed 0, 
+rejected 0
+  02-24 14:24:47.238  
+2898  2898 I Finsky  
+: [2] WM::SCH: 
+Logging work start 
+for 37-84
+  02-24 14:24:47.239  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+> 02-24 14:24:47.239  
+2898  2898 I Finsky  
+: [2] Received an 
+install/uninstall 
+event for package 
+com.tempapp.test
+  02-24 14:24:47.240  
+2898  2898 I Finsky  
+: [2] SCH: 
+jobFinished: 37-84. 
+TimeElapsed: 22ms.
+  02-24 14:24:47.240  
+2898  2898 I Finsky  
+: [2] WM::SCH: 
+Logging work end for 
+37-84
+  02-24 14:24:47.253  
+ 838   838 W Looper  
+: Drained
+  02-24 14:24:47.268  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:47.271  
+1952  6435 I aukg    
+: Using pair HTTP 
+connection
+  02-24 14:24:47.277  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:47.281  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.282  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.283  
+1952  6444 I abhp    
+: [Upload] Connected
+  02-24 14:24:47.283  
+6441  6441 W dumpsys 
+: Thread Pool max 
+thread count is 0. 
+Cannot cache binder 
+as linkToDeath cannot 
+be implemented. 
+serviceName: package
+  02-24 14:24:47.285  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.287  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.287  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.287  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.288  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.302  
+2898  3039 I Finsky  
+: [54] Not an active 
+Cubes user. Ignoring 
+package 
+install/uninstall 
+event.
+  02-24 14:24:47.337  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:47.391  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.392  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:47.446  
+2898  3018 I Finsky  
+: [50] Current 
+account updated in PVS
+  02-24 14:24:48.705  
+2158  4927 I Icing   
+: Indexing com.google.
+android.gms-apps from 
+com.google.android.gms
+  02-24 14:24:48.706  
+2158  4927 I Icing   
+: Indexing done com.go
+ogle.android.gms-apps
+> 02-24 14:24:48.921  
+1456  1499 D 
+PackageUpdatedTask: 
+Package updated: 
+mOp=UPDATE packages=[c
+om.tempapp.test], 
+user=UserHandle{0}
+> 02-24 14:24:48.939  
+3371  6365 I 
+AiAiEcho: AppIndexer P
+ackage:[com.tempapp.te
+st] UserProfile:[0] 
+Enabled:[true].
+> 02-24 14:24:48.945  
+3371  6365 I 
+AiAiEcho: 
+AppFetcherImplV2 
+updateApps package:[co
+m.tempapp.test], 
+userId:[0], 
+reason:[package is 
+updated.].
+  02-24 14:24:48.977  
+2158  4927 I Icing   
+: Indexing com.google.
+android.gms-apps from 
+com.google.android.gms
+> 02-24 14:24:48.979  
+1456  1499 W 
+AllAppsList: 
+updatePackage: no 
+Activities matched 
+updated package, 
+removing any AppInfo 
+with package=com.tempa
+pp.test, 
+user=UserHandle{0}
+  02-24 14:24:48.983  
+2158  4927 I Icing   
+: Indexing done com.go
+ogle.android.gms-apps
+  02-24 14:24:48.988  
+2158  4927 I Icing   
+: Indexing com.google.
+android.gms-apps from 
+com.google.android.gms
+  02-24 14:24:49.007  
+2158  4927 I Icing   
+: Indexing done com.go
+ogle.android.gms-apps
+  02-24 14:24:49.370  
+1704  2221 I 
+.apps.wellbeing: Asset
+Manager2(0x7dc3e424b6f
+8) locale list 
+changing from [] to 
+[en-US]
+  02-24 14:24:49.419  
+1704  2221 I 
+.apps.wellbeing: Asset
+Manager2(0x7dc3e424ec1
+8) locale list 
+changing from [] to 
+[en-US]
+  02-24 14:24:49.483  
+6326  6334 I AidlLazyS
+erviceRegistrar: 
+Process has 0 (of 2 
+available) client(s) 
+in use after 
+notification android.s
+ystem.virtualizationma
+intenance has 
+clients: 0
+  02-24 14:24:49.483  
+6326  6334 I AidlLazyS
+erviceRegistrar: 
+Trying to shut down 
+the service. No 
+clients in use for 
+any service in 
+process.
+  02-24 14:24:49.524  
+6326  6334 I AidlLazyS
+erviceRegistrar: 
+Unregistered all 
+clients and exiting
+  02-24 14:24:49.898  
+ 838  3461 D 
+ConnectivityService: 
+requestNetwork for 
+uid/pid:10149/1952 
+activeRequest: null 
+callbackRequest: 172 
+[NetworkRequest [ 
+REQUEST id=172, [ 
+Transports: CELLULAR 
+Capabilities: INTERNET
+&NOT_RESTRICTED&TRUSTE
+D&NOT_VPN&NOT_VCN_MANA
+GED&NOT_BANDWIDTH_CONS
+TRAINED Uid: 10149 
+RequestorUid: 10149 
+RequestorPkg: com.goog
+le.android.googlequick
+searchbox 
+UnderlyingNetworks: 
+Null] ]] callback 
+flags: 0 order: 
+2147483647 
+isUidTracked: false 
+declaredMethods: AVAIL
+|LOSING|LOST|NC|LP
+  02-24 14:24:49.925  
+2898  6430 I Finsky  
+: [207] App states 
+replicator found 10 
+unowned apps
+  02-24 14:24:49.945  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:49.957  
+2898  3014 I Finsky  
+: [47] Current 
+account updated in PVS
+  02-24 14:24:50.002  
+2898  3042 I Finsky  
+: [55] Completed 0 
+account content syncs 
+with 0 successful.
+  02-24 14:24:50.010  
+2898  2898 I Finsky  
+: [2] [ContentSync] 
+Installation state 
+replication succeeded.
+  02-24 14:24:50.010  
+2898  2898 I Finsky  
+: [2] SCH: 
+jobFinished: 12-1. 
+TimeElapsed: 3611ms.
+  02-24 14:24:50.011  
+2898  2898 I Finsky  
+: [2] WM::SCH: 
+Logging work end for 
+12-1
+  02-24 14:24:50.018  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:50.018  
+2898  3015 I Finsky  
+: [48] Current 
+account updated in PVS
+  02-24 14:24:50.036  
+2898  3013 I Finsky  
+: [46] Current 
+account updated in PVS
+  02-24 14:24:50.094  
+2898  2902 W 
+android.vending: 
+Suspending all 
+threads took: 45.226ms
+  02-24 14:25:02.090  
+6424  6424 E FeatureFl
+agsImplExport: android
+.os.flagging.AconfigSt
+orageReadException: ER
+ROR_PACKAGE_NOT_FOUND:
+ package android.xr 
+cannot be found on 
+the device
+  02-24 14:25:02.222  
+6424  6424 D UiAutomat
+ionConnection: 
+Created on user 
+UserHandle{0}
+> 02-24 14:25:02.228  
+ 838  3461 I 
+ActivityManager: 
+Force stopping 
+com.tempapp 
+appid=10224 user=0: 
+start instr
+  02-24 14:25:02.234  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.235  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:02.235  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.236  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.236  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.236  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.237  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.237  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.237  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.238  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.238  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.238  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.240  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.241  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:02.241  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:02.242  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.243  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.244  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.247  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.248  
+ 838  3461 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:02.288  
+ 838  3461 V Grammatic
+alInflectionUtils: 
+AttributionSource: and
+roid.content.Attributi
+onSource@80f23214 
+does not have READ_SYS
+TEM_GRAMMATICAL_GENDER
+ permission.
+  02-24 14:25:02.302  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+> 02-24 14:25:02.302  
+ 838  3461 I 
+AppsFilter: 
+interaction: PackageSe
+tting{28cf3ad com.andr
+oid.microdroid.empty_p
+ayload/10212} -> Packa
+geSetting{9d8bf7d 
+com.tempapp/10224} 
+BLOCKED
+> 02-24 14:25:02.303  
+ 838  3461 I 
+AppsFilter: 
+interaction: PackageSe
+tting{7bc1a73 com.deto
+xtestingapp.test/10226
+} -> PackageSetting{9d
+8bf7d 
+com.tempapp/10224} 
+BLOCKED
+> 02-24 14:25:02.303  
+ 838  3461 I 
+AppsFilter: 
+interaction: PackageSe
+tting{3187d30 com.deto
+xtestingapp/10225} -> 
+PackageSetting{9d8bf7d
+ com.tempapp/10224} 
+BLOCKED
+  02-24 14:25:02.357  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 54ms so 
+far, now at 
+startProcess: asking 
+zygote to start proc
+  02-24 14:25:02.681  
+ 484   484 D Zygote  
+: Forked child 
+process 6516
+  02-24 14:25:02.690  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 387ms so 
+far, now at 
+startProcess: 
+returned from zygote!
+  02-24 14:25:02.690  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 387ms so 
+far, now at 
+startProcess: done 
+updating battery stats
+  02-24 14:25:02.691  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 388ms so 
+far, now at 
+startProcess: 
+building log message
+> 02-24 14:25:02.691  
+ 838   936 I 
+ActivityManager: 
+Start proc 6516:com.te
+mpapp/u0a224 for 
+added application 
+com.tempapp
+  02-24 14:25:02.692  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 388ms so 
+far, now at 
+startProcess: 
+starting to update 
+pids map
+  02-24 14:25:02.701  
+ 838   936 I 
+ActivityManager: 
+ProcessObserver 
+broadcast disabled
+  02-24 14:25:02.701  
+ 838   936 W 
+ActivityManager: Slow 
+operation: 398ms so 
+far, now at 
+startProcess: done 
+updating pids map
+  02-24 14:25:02.809  
+ 838   937 I 
+libprocessgroup: 
+Removed cgroup /sys/fs
+/cgroup/apps/uid_10145
+/pid_3420
+  02-24 14:25:02.824  
+ 484   484 I Zygote  
+: Process 3420 exited 
+due to signal 9 
+(Killed)
+  02-24 14:25:02.914  
+ 838  1117 D 
+ConnectivityService: 
+releasing 
+NetworkRequest [ 
+REQUEST id=134, [ 
+Capabilities: INTERNET
+&NOT_RESTRICTED&TRUSTE
+D&NOT_VCN_MANAGED&NOT_
+BANDWIDTH_CONSTRAINED 
+Uid: 10145 
+RequestorUid: 10145 
+RequestorPkg: 
+com.android.vending 
+UnderlyingNetworks: 
+Null] ] (release 
+request)
+  02-24 14:25:02.919  
+ 838  1117 D 
+ConnectivityService: 
+releasing 
+NetworkRequest [ 
+REQUEST id=145, [ 
+Capabilities: INTERNET
+&NOT_RESTRICTED&TRUSTE
+D&NOT_VCN_MANAGED&NOT_
+BANDWIDTH_CONSTRAINED 
+Uid: 10145 
+RequestorUid: 10145 
+RequestorPkg: 
+com.android.vending 
+UnderlyingNetworks: 
+Null] ] (release 
+request)
+  02-24 14:25:02.921  
+ 838  1117 D 
+ConnectivityService: 
+releasing 
+NetworkRequest [ 
+REQUEST id=132, [ 
+Capabilities: INTERNET
+&NOT_RESTRICTED&TRUSTE
+D&NOT_VCN_MANAGED&NOT_
+BANDWIDTH_CONSTRAINED 
+Uid: 10145 
+RequestorUid: 10145 
+RequestorPkg: 
+com.android.vending 
+UnderlyingNetworks: 
+Null] ] (release 
+request)
+> 02-24 14:25:03.203  
+6516  6516 I 
+com.tempapp: 
+Late-enabling 
+-Xcheck:jni
+> 02-24 14:25:04.436  
+6516  6516 I 
+com.tempapp: Using 
+CollectorTypeCMC GC.
+> 02-24 14:25:04.496  
+6516  6516 W 
+com.tempapp: 
+Unexpected CPU 
+variant for x86: 
+x86_64.
+> 02-24 14:25:04.496  
+6516  6516 W 
+com.tempapp: Known 
+variants: atom, 
+sandybridge, 
+silvermont, goldmont, 
+goldmont-plus, goldmon
+t-without-sha-xsaves, 
+tremont, kabylake, 
+alderlake, default
+  02-24 14:25:04.540  
+1448  1736 D 
+SatelliteController: i
+isInCarrierRoamingNbIo
+tNtn: satellite is 
+disabled
+  02-24 14:25:04.632  
+ 566   588 I adbd    
+: jdwp connection 
+from 6516
+  02-24 14:25:04.836  
+6516  6516 D 
+nativeloader: Load lib
+framework-connectivity
+-tiramisu-jni.so 
+using APEX ns 
+com_android_tethering 
+for caller /apex/com.a
+ndroid.tethering/javal
+ib/framework-connectiv
+ity-t.jar: ok
+> 02-24 14:25:05.663  
+6516  6516 W 
+ActivityThread: 
+Package uses 
+different ABI(s) than 
+its instrumentation: 
+package[com.tempapp]: 
+x86_64, null instrumen
+tation[com.tempapp.tes
+t]: null, null
+> 02-24 14:25:05.694  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+shared library size 
+mismatch. Expected=2, 
+found=0 (PCL[]{PCL[/sy
+stem/framework/android
+.test.base.jar*2789897
+741]#PCL[/system/frame
+work/android.test.mock
+.jar*3361312393]} | 
+PCL[])
+> 02-24 14:25:05.710  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+classpath size 
+mismatch. expected=0, 
+found=1 (PCL[] | PCL[/
+system/framework/andro
+id.test.runner.jar*895
+143020])
+> 02-24 14:25:05.719  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+classpath size 
+mismatch. expected=0, 
+found=2 (PCL[] | PCL[/
+system/framework/andro
+id.test.runner.jar*895
+143020:/system/framewo
+rk/android.test.mock.j
+ar*3361312393])
+  02-24 14:25:06.708  
+ 838  1053 D 
+ActivityManager: 
+freezing 3194 com.goog
+le.android.permissionc
+ontroller
+  02-24 14:25:06.716  
+ 838  1117 D 
+InetDiagMessage: 
+Destroyed 0 sockets, 
+proto=IPPROTO_TCP, 
+family=AF_INET, 
+states=14
+  02-24 14:25:06.718  
+ 838  1117 D 
+InetDiagMessage: 
+Destroyed 0 sockets, 
+proto=IPPROTO_TCP, 
+family=AF_INET6, 
+states=14
+  02-24 14:25:06.718  
+ 838  1117 D 
+InetDiagMessage: 
+Destroyed live tcp 
+sockets for 
+uids={10196} in 4ms
+> 02-24 14:25:06.980  
+6516  6516 D 
+nativeloader: 
+Configuring clns-9 
+for other apk /system/
+framework/android.test
+.runner.jar:/system/fr
+amework/android.test.m
+ock.jar:/system/framew
+ork/android.test.base.
+jar:/data/app/~~LXacXW
+NzqaScpGBtubkBkg==/com
+.tempapp.test-i21vHKBR
+hX0NxZltaKUWbw==/base.
+apk:/data/app/~~_EnuLM
+a7l8TFMIAOKVewFw==/com
+.tempapp-sOs15AOLBSLlV
+Q05uRZEAQ==/base.apk. 
+target_sdk_version=36,
+ uses_libraries=, libr
+ary_path=/data/app/~~L
+XacXWNzqaScpGBtubkBkg=
+=/com.tempapp.test-i21
+vHKBRhX0NxZltaKUWbw==/
+lib/x86_64:/data/app/~
+~_EnuLMa7l8TFMIAOKVewF
+w==/com.tempapp-sOs15A
+OLBSLlVQ05uRZEAQ==/lib
+/x86_64:/data/app/~~LX
+acXWNzqaScpGBtubkBkg==
+/com.tempapp.test-i21v
+HKBRhX0NxZltaKUWbw==/b
+ase.apk!/lib/x86_64:/d
+ata/app/~~_EnuLMa7l8TF
+MIAOKVewFw==/com.tempa
+pp-sOs15AOLBSLlVQ05uRZ
+EAQ==/base.apk!/lib/x8
+6_64, permitted_path=/
+data:/mnt/expand:/data
+/user/0/com.tempapp
+> 02-24 14:25:07.036  
+6516  6516 I 
+com.tempapp: AssetMana
+ger2(0x7dc3e4248b38) 
+locale list changing 
+from [] to [en-US]
+  02-24 14:25:07.259  
+6516  6516 V 
+GraphicsEnvironment: 
+Currently set values 
+for:
+  02-24 14:25:07.259  
+6516  6516 V 
+GraphicsEnvironment:  
+ angle_gl_driver_selec
+tion_pkgs=[]
+  02-24 14:25:07.260  
+6516  6516 V 
+GraphicsEnvironment:  
+ angle_gl_driver_selec
+tion_values=[]
+> 02-24 14:25:07.260  
+6516  6516 V 
+GraphicsEnvironment: 
+com.tempapp is not 
+listed in 
+per-application 
+setting
+  02-24 14:25:07.306  
+6516  6516 V 
+GraphicsEnvironment: 
+ANGLE allowlist from 
+config: com.dreamgames
+.royalmatch 
+com.dts.freefiremax 
+com.dxx.firenow com.gr
+amgames.mergedragons 
+com.ludo.king com.moja
+ng.minecraftpe 
+com.my.defense 
+com.nintendo.zaka 
+com.os.airforce com.pl
+ayrix.fishdomdd.gplay 
+io.teslatech.callbreak
+ jp.konami.prospia net
+.peakgames.toonblast
+> 02-24 14:25:07.306  
+6516  6516 V 
+GraphicsEnvironment: 
+com.tempapp is not 
+listed in ANGLE 
+allowlist or 
+settings, returning 
+default
+  02-24 14:25:07.308  
+6516  6516 V 
+GraphicsEnvironment: 
+Neither updatable 
+production driver nor 
+prerelease driver is 
+supported.
+  02-24 14:25:07.503  
+6516  6516 D 
+ApplicationLoaders: 
+Returning 
+zygote-cached class 
+loader: /system/framew
+ork/android.test.base.
+jar
+  02-24 14:25:07.522  
+6542  6542 W dumpsys 
+: Thread Pool max 
+thread count is 0. 
+Cannot cache binder 
+as linkToDeath cannot 
+be implemented. 
+serviceName: package
+> 02-24 14:25:07.527  
+6516  6516 D 
+nativeloader: 
+Configuring clns-10 
+for other apk /system/
+framework/android.test
+.mock.jar. target_sdk_
+version=36, 
+uses_libraries=ALL, li
+brary_path=/data/app/~
+~LXacXWNzqaScpGBtubkBk
+g==/com.tempapp.test-i
+21vHKBRhX0NxZltaKUWbw=
+=/lib/x86_64:/data/app
+/~~_EnuLMa7l8TFMIAOKVe
+wFw==/com.tempapp-sOs1
+5AOLBSLlVQ05uRZEAQ==/l
+ib/x86_64, permitted_p
+ath=/data:/mnt/expand
+  02-24 14:25:07.538  
+6516  6516 D 
+ApplicationLoaders: 
+Returning 
+zygote-cached class 
+loader: /system/framew
+ork/android.test.base.
+jar
+> 02-24 14:25:07.565  
+6516  6516 D 
+nativeloader: 
+Configuring clns-11 
+for other apk /system/
+framework/android.test
+.runner.jar. target_sd
+k_version=36, 
+uses_libraries=ALL, li
+brary_path=/data/app/~
+~LXacXWNzqaScpGBtubkBk
+g==/com.tempapp.test-i
+21vHKBRhX0NxZltaKUWbw=
+=/lib/x86_64:/data/app
+/~~_EnuLMa7l8TFMIAOKVe
+wFw==/com.tempapp-sOs1
+5AOLBSLlVQ05uRZEAQ==/l
+ib/x86_64, permitted_p
+ath=/data:/mnt/expand
+> 02-24 14:25:07.597  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+shared library size 
+mismatch. Expected=2, 
+found=3 (PCL[]{PCL[/sy
+stem/framework/android
+.test.base.jar*2789897
+741]#PCL[/system/frame
+work/android.test.mock
+.jar*3361312393]} | PC
+L[]{PCL[/system/framew
+ork/android.test.base.
+jar*2789897741]#PCL[/s
+ystem/framework/androi
+d.test.mock.jar*336131
+2393]#PCL[/system/fram
+ework/android.test.run
+ner.jar*895143020]{PCL
+[/system/framework/and
+roid.test.base.jar*278
+9897741]#PCL[/system/f
+ramework/android.test.
+mock.jar*3361312393]}}
+;PCL[/system/framework
+/android.test.runner.j
+ar*895143020:/system/f
+ramework/android.test.
+mock.jar*3361312393:/s
+ystem/framework/androi
+d.test.base.jar*278989
+7741:/data/app/~~LXacX
+WNzqaScpGBtubkBkg==/co
+m.tempapp.test-i21vHKB
+RhX0NxZltaKUWbw==/base
+.apk*2246555010:/data/
+app/~~_EnuLMa7l8TFMIAO
+KVewFw==/com.tempapp-s
+Os15AOLBSLlVQ05uRZEAQ=
+=/base.apk*4106127221]
+)
+> 02-24 14:25:07.614  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+classpath size 
+mismatch. expected=0, 
+found=1 (PCL[] | PCL[/
+system/framework/andro
+id.test.runner.jar*895
+143020]{PCL[/system/fr
+amework/android.test.b
+ase.jar*2789897741]#PC
+L[/system/framework/an
+droid.test.mock.jar*33
+61312393]#PCL[/system/
+framework/android.test
+.runner.jar*895143020]
+{PCL[/system/framework
+/android.test.base.jar
+*2789897741]#PCL[/syst
+em/framework/android.t
+est.mock.jar*336131239
+3]}};PCL[/system/frame
+work/android.test.runn
+er.jar*895143020:/syst
+em/framework/android.t
+est.mock.jar*336131239
+3:/system/framework/an
+droid.test.base.jar*27
+89897741:/data/app/~~L
+XacXWNzqaScpGBtubkBkg=
+=/com.tempapp.test-i21
+vHKBRhX0NxZltaKUWbw==/
+base.apk*2246555010:/d
+ata/app/~~_EnuLMa7l8TF
+MIAOKVewFw==/com.tempa
+pp-sOs15AOLBSLlVQ05uRZ
+EAQ==/base.apk*4106127
+221])
+> 02-24 14:25:07.711  
+6516  6516 W 
+com.tempapp: 
+ClassLoaderContext 
+classpath size 
+mismatch. expected=0, 
+found=2 (PCL[] | PCL[/
+system/framework/andro
+id.test.runner.jar*895
+143020:/system/framewo
+rk/android.test.mock.j
+ar*3361312393]{PCL[/sy
+stem/framework/android
+.test.base.jar*2789897
+741]#PCL[/system/frame
+work/android.test.mock
+.jar*3361312393]#PCL[/
+system/framework/andro
+id.test.runner.jar*895
+143020]{PCL[/system/fr
+amework/android.test.b
+ase.jar*2789897741]#PC
+L[/system/framework/an
+droid.test.mock.jar*33
+61312393]}};PCL[/syste
+m/framework/android.te
+st.runner.jar*89514302
+0:/system/framework/an
+droid.test.mock.jar*33
+61312393:/system/frame
+work/android.test.base
+.jar*2789897741:/data/
+app/~~LXacXWNzqaScpGBt
+ubkBkg==/com.tempapp.t
+est-i21vHKBRhX0NxZltaK
+UWbw==/base.apk*224655
+5010:/data/app/~~_EnuL
+Ma7l8TFMIAOKVewFw==/co
+m.tempapp-sOs15AOLBSLl
+VQ05uRZEAQ==/base.apk*
+4106127221])
+  02-24 14:25:08.677  
+2105  2105 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/base.odex) is 
+kOatUpToDate with 
+filter 
+'speed-profile' 
+executable 'false'
+  02-24 14:25:08.812  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_AdsDynam
+ite_installtime.odex) 
+is kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:08.901  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_CronetDy
+namite_installtime.ode
+x) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:08.912  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+Loader_installtime.ode
+x) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:08.932  
+2105  2105 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+ModulesA_installtime.o
+dex) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:08.970  
+ 838   893 I 
+system_server: 
+Background concurrent 
+mark compact GC freed 
+32MB AllocSpace 
+bytes, 41(1148KB) LOS 
+objects, 43% free, 
+31MB/55MB, paused 
+4.124ms,5.700ms total 
+528.771ms
+  02-24 14:25:09.047  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+ModulesC_installtime.o
+dex) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:09.055  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_GoogleCe
+rtificates_installtime
+.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:09.065  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_MapsDyna
+mite_installtime.odex)
+ is kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:09.071  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Measurem
+entDynamite_installtim
+e.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:09.078  
+2105  4266 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_all_loca
+le_splits.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:09.083  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000e/dl-MlkitBar
+codeUi.optional_260534
+100800.apk has no 
+usable artifacts
+  02-24 14:25:09.097  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000d/dl-TfliteDy
+namiteDynamite.integ_2
+52130102100800.apk 
+has no usable 
+artifacts
+  02-24 14:25:09.111  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000009/dl-PlayClou
+dSearch.optional_26053
+4100000.apk has no 
+usable artifacts
+  02-24 14:25:09.115  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000001/CronetDynam
+ite.apk has no usable 
+artifacts
+  02-24 14:25:09.116  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000002/DynamiteLoa
+der.apk has no usable 
+artifacts
+  02-24 14:25:09.122  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000c/dl-MlkitOcr
+Common.optional_260534
+100800.apk has no 
+usable artifacts
+  02-24 14:25:09.127  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000005/GoogleCerti
+ficates.apk has no 
+usable artifacts
+> 02-24 14:25:09.132  
+6516  6516 I 
+com.tempapp: AssetMana
+ger2(0x7dc3e4246bf8) 
+locale list changing 
+from [] to [en-US]
+  02-24 14:25:09.134  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000b/dl-VisionOc
+r.optional_26053410000
+0.apk has no usable 
+artifacts
+  02-24 14:25:09.153  
+2105  4266 I artd    
+: GetBestInfo: vdex 
+next to the dex file (
+/data/user/0/com.googl
+e.android.gms/app_dg_c
+ache/BF7C023AB90CCF01D
+1F467FC1CEBAF866511FF2
+9/oat/x86_64/the.vdex)
+ is kOatUpToDate with 
+filter 'verify' 
+executable 'false'
+  02-24 14:25:09.164  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000007/Measurement
+Dynamite.apk has no 
+usable artifacts
+  02-24 14:25:09.168  
+2105  4266 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000a/dl-Appsearc
+h.optional_26053410080
+0.apk has no usable 
+artifacts
+> 02-24 14:25:09.582  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:10.161  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:10.163  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:10.528  
+1375  1552 D 
+ApfFilter: (wlan0): 
+Adding RA fe80::2 -> 
+ff02::1 1800s 
+fec0::/64 
+86400s/14400s DNS 
+1200000s fec0::3 
+> 02-24 14:25:11.433  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:11.434  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:12.337  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:12.338  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:13.114  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:13.115  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:14.233  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:14.234  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:14.541  
+1448  1736 D 
+SatelliteController: i
+isInCarrierRoamingNbIo
+tNtn: satellite is 
+disabled
+> 02-24 14:25:15.617  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:15.625  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.031  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.043  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.281  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.282  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.524  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.530  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.771  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:16.773  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.048  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.073  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:17.268  
+6546  6546 W dumpsys 
+: Thread Pool max 
+thread count is 0. 
+Cannot cache binder 
+as linkToDeath cannot 
+be implemented. 
+serviceName: package
+> 02-24 14:25:17.335  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.338  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:17.510  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/base.odex) is 
+kOatUpToDate with 
+filter 
+'speed-profile' 
+executable 'false'
+  02-24 14:25:17.514  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_AdsDynam
+ite_installtime.odex) 
+is kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:17.517  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_CronetDy
+namite_installtime.ode
+x) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:17.520  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+Loader_installtime.ode
+x) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:17.524  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+ModulesA_installtime.o
+dex) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:17.540  
+2105  2105 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Dynamite
+ModulesC_installtime.o
+dex) is kOatUpToDate 
+with filter 'speed' 
+executable 'false'
+  02-24 14:25:17.549  
+2105  2105 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_GoogleCe
+rtificates_installtime
+.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:17.555  
+2105  2105 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_MapsDyna
+mite_installtime.odex)
+ is kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:17.560  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_Measurem
+entDynamite_installtim
+e.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:17.563  
+2105  2116 I artd    
+: GetBestInfo: odex 
+next to the dex file (
+/data/app/~~uvGpu_bUP_
+hck_JWTbfECA==/com.goo
+gle.android.gms-4GfspS
+Ih3LFsCjPCl5UyaA==/oat
+/x86_64/split_all_loca
+le_splits.odex) is 
+kOatUpToDate with 
+filter 'speed' 
+executable 'false'
+  02-24 14:25:17.565  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000e/dl-MlkitBar
+codeUi.optional_260534
+100800.apk has no 
+usable artifacts
+  02-24 14:25:17.567  
+2105  2105 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000d/dl-TfliteDy
+namiteDynamite.integ_2
+52130102100800.apk 
+has no usable 
+artifacts
+  02-24 14:25:17.568  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000009/dl-PlayClou
+dSearch.optional_26053
+4100000.apk has no 
+usable artifacts
+  02-24 14:25:17.569  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000001/CronetDynam
+ite.apk has no usable 
+artifacts
+  02-24 14:25:17.570  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000002/DynamiteLoa
+der.apk has no usable 
+artifacts
+  02-24 14:25:17.572  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000c/dl-MlkitOcr
+Common.optional_260534
+100800.apk has no 
+usable artifacts
+  02-24 14:25:17.577  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000005/GoogleCerti
+ficates.apk has no 
+usable artifacts
+  02-24 14:25:17.579  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000b/dl-VisionOc
+r.optional_26053410000
+0.apk has no usable 
+artifacts
+  02-24 14:25:17.582  
+2105  2116 I artd    
+: GetBestInfo: vdex 
+next to the dex file (
+/data/user/0/com.googl
+e.android.gms/app_dg_c
+ache/BF7C023AB90CCF01D
+1F467FC1CEBAF866511FF2
+9/oat/x86_64/the.vdex)
+ is kOatUpToDate with 
+filter 'verify' 
+executable 'false'
+  02-24 14:25:17.583  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/00000007/Measurement
+Dynamite.apk has no 
+usable artifacts
+  02-24 14:25:17.585  
+2105  2116 I artd    
+: GetBestInfo: /data/u
+ser_de/0/com.google.an
+droid.gms/app_chimera/
+m/0000000a/dl-Appsearc
+h.optional_26053410080
+0.apk has no usable 
+artifacts
+> 02-24 14:25:17.625  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.626  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.909  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:17.917  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.155  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.156  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.393  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.396  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:18.491  
+ 838  1038 I 
+system_server: AssetMa
+nager2(0x7dc3e42e7198)
+ locale list changing 
+from [] to [en-US]
+  02-24 14:25:18.497  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:18.540  
+ 838  1053 D 
+ActivityManager: 
+freezing 2158 
+com.google.android.gms
+> 02-24 14:25:18.654  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.655  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.886  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:18.888  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.161  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.165  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.428  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.449  
+6516  6529 W 
+com.tempapp: 
+Suspending all 
+threads took: 7.093ms
+> 02-24 14:25:19.469  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.727  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:19.740  
+6516  6529 W 
+com.tempapp: 
+Suspending all 
+threads took: 6.113ms
+> 02-24 14:25:19.795  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:20.006  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:20.007  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:20.129  
+ 838   935 I 
+ActivityManager: 
+Extending process 
+start timeout by 
+275ms for 
+ProcessRecord{2f38ed3 
+6516:com.tempapp/u0a22
+4}
+> 02-24 14:25:20.200  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:20.200  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:20.439  
+ 838  6549 D 
+ActivityManager: 
+created ANR temporary 
+file:/data/anr/temp_an
+r_2508486560735566109.
+txt
+  02-24 14:25:20.439  
+ 838  6549 I 
+ActivityManager: 
+Collecting stacks for 
+pid 6516 into 
+temporary file temp_an
+r_2508486560735566109.
+txt
+> 02-24 14:25:20.443  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:20.444  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+  02-24 14:25:20.450  
+ 838  6550 I 
+ActivityManager: 
+dumpStackTraces 
+pids=null
+  02-24 14:25:20.457  
+ 838  6549 E 
+system_server: Could 
+not open /dev/binderfs
+/binder_logs/transacti
+ons. Likely a 
+permissions issue. 
+errno: 2
+  02-24 14:25:20.457  
+ 838  6549 E 
+android.os.Debug: 
+Failed to get binder 
+state info for pid: 
+6516 status: -2: No 
+such file or directory
+  02-24 14:25:20.460  
+ 838  6550 I 
+ActivityManager: 
+Dumping to /data/anr/a
+nr_2026-02-24-14-25-20
+-451
+  02-24 14:25:20.466  
+ 838  6549 I 
+system_server: 
+libdebuggerd_client: 
+started dumping 
+process 6516
+  02-24 14:25:20.444  
+ 838   838 W 
+AnrMainProcessD: 
+type=1400 
+audit(0.0:47): avc:  
+denied  { read } for  
+name="transactions" 
+dev="binder" 
+ino=1048587 scontext=u
+:r:system_server:s0 tc
+ontext=u:object_r:bind
+erfs_logs_transactions
+:s0 tclass=file 
+permissive=0
+  02-24 14:25:20.498  
+ 307   307 I 
+tombstoned: 
+registered intercept 
+for pid 6516 and type 
+kDebuggerdJavaBacktrac
+e
+> 02-24 14:25:20.499  
+6516  6525 I 
+com.tempapp: Thread[2,
+tid=6525,WaitingInMain
+SignalCatcherLoop,Thre
+ad*=0x7dc3842512c0,pee
+r=0x2001a30,"Signal 
+Catcher"]: reacting 
+to signal 3
+> 02-24 14:25:20.499  
+6516  6525 I 
+com.tempapp: 
+> 02-24 14:25:21.010  
+6516  6529 W 
+com.tempapp: 
+Suspending all 
+threads took: 
+267.003ms
+> 02-24 14:25:21.166  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:21.166  
+6516  6516 W 
+com.tempapp: Opening 
+an oat file without a 
+class loader. Are you 
+using the deprecated 
+DexFile APIs?
+> 02-24 14:25:21.242  
+6516  6529 W 
+com.tempapp: 
+Suspending all 
+threads took: 7.774ms
+  02-24 14:25:21.309  
+ 307   307 I 
+tombstoned: received 
+crash request for pid 
+6516
+  02-24 14:25:21.310  
+ 307   307 I 
+tombstoned: found 
+intercept fd 512 for 
+pid 6516 and type kDeb
+uggerdJavaBacktrace
+> 02-24 14:25:21.310  
+6516  6525 I 
+com.tempapp: Wrote 
+stack traces to 
+tombstoned
+  02-24 14:25:21.310  
+ 307   307 W 
+tombstoned: skipping 
+tombstone file 
+creation due to 
+intercept
+  02-24 14:25:21.315  
+ 838  6549 I 
+system_server: 
+libdebuggerd_client: 
+done dumping process 
+6516
+  02-24 14:25:21.338  
+ 838  6550 I 
+ActivityManager: 
+dumpStackTraces 
+nativepids=null
+  02-24 14:25:21.338  
+ 838  6550 I 
+ActivityManager: 
+dumpStackTraces 
+extraPids=null
+  02-24 14:25:21.338  
+ 838  6550 I 
+ActivityManager: Done 
+dumping
+> 02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: ANR 
+in com.tempapp
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: PID: 
+6516
+> 02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+Reason: Process 
+ProcessRecord{2f38ed3 
+6516:com.tempapp/u0a22
+4} failed to complete 
+startup
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+ErrorId: 7f651bd4-24c2
+-4cc1-887a-61003a21518
+2
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+Frozen: false
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+Load: 0.0 / 0.0 / 0.0
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- Output from 
+/proc/pressure/memory 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: some 
+avg10=6.90 
+avg60=13.94 
+avg300=10.99 
+total=109173250
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: full 
+avg10=5.19 avg60=6.81 
+avg300=4.83 
+total=55319107
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- End output from 
+/proc/pressure/memory 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- Output from 
+/proc/pressure/cpu 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: some 
+avg10=14.12 
+avg60=37.31 
+avg300=31.11 
+total=369404878
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: full 
+avg10=0.00 avg60=0.00 
+avg300=0.00 total=0
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- End output from 
+/proc/pressure/cpu 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- Output from 
+/proc/pressure/io 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: some 
+avg10=2.60 avg60=6.24 
+avg300=4.86 
+total=90934213
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: full 
+avg10=0.69 avg60=1.12 
+avg300=0.71 
+total=21356902
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+----- End output from 
+/proc/pressure/io 
+-----
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: CPU 
+usage from 18706ms to 
+-2ms ago (2026-02-24 
+14:25:01.714 to 
+2026-02-24 
+14:25:20.422):
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager:   
+22% 
+838/system_server: 
+2.8% user + 19% 
+kernel / faults: 3369 
+minor 120 major
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager:   
+16% 51/kcompactd0: 0% 
+user + 16% kernel
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager:   
+15% 61/kswapd0: 0% 
+user + 15% kernel
+  02-24 14:25:21.359  
+ 838  6550 E 
+ActivityManager: 0% 
+TOTAL: 0% user + 0% 
+kernel
+  02-24 14:25:21.382  
+ 838  6552 I DropBoxMa
+nagerService: add 
+tag=data_app_anr 
+isTagEnabled=true 
+flags=0x6
+> 02-24 14:25:21.382  
+ 838  6550 I 
+ActivityManager: 
+Killing 6516:com.tempa
+pp/u0a224 (adj 0): bg 
+anr
+> 02-24 14:25:21.389  
+ 838  6550 D 
+ActivityManager: 
+Completed ANR of 
+com.tempapp in 965ms, 
+latency 1ms
+  02-24 14:25:21.411  
+ 566   566 I adbd    
+: Remote process 
+closed the socket (on 
+MSG_PEEK)
+  02-24 14:25:21.414  
+ 484   484 I Zygote  
+: Process 6516 exited 
+due to signal 9 
+(Killed)
+  02-24 14:25:21.415  
+ 838   937 I 
+libprocessgroup: 
+Removed cgroup /sys/fs
+/cgroup/apps/uid_10224
+/pid_6516
+> 02-24 14:25:21.427  
+ 838  1301 W 
+ActivityManager: 
+Crash of app 
+com.tempapp running 
+instrumentation Compon
+entInfo{com.tempapp.te
+st/android.test.Instru
+mentationTestRunner}
+> 02-24 14:25:21.429  
+ 838  1301 I 
+ActivityManager: 
+Force stopping 
+com.tempapp 
+appid=10224 user=0: 
+finished inst
+  02-24 14:25:21.434  
+6424  6424 I 
+app_process: 
+System.exit called, 
+status: 0
+  02-24 14:25:21.434  
+6424  6424 I 
+AndroidRuntime: VM 
+exiting with result 
+code 0.
+  02-24 14:25:21.434  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.435  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.436  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.438  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.438  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.439  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.440  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.441  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.441  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.442  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:21.442  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.442  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.443  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.443  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.443  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.443  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+  02-24 14:25:21.444  
+ 838  1301 W 
+IPCThreadState: 
+Sending oneway calls 
+to frozen process.
+  02-24 14:25:21.444  
+ 838  1184 D Backgroun
+dInstallControlService
+: Package event 
+received: 0
+
+
